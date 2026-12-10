@@ -1,0 +1,2670 @@
+Logging to /kaggle/working/scdiffusion/output/classifier_checkpoint/logs/muris_scvi_classifier
+creating model and diffusion...
+creating data loader...
+classifier device: cuda
+scVI device selection: auto
+creating optimizer...
+training classifier model...
+-----------------------------
+| grad_norm      | 2.57     |
+| param_norm     | 49.8     |
+| samples        | 128      |
+| step           | 0        |
+| train_acc@1    | 0.0703   |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 2.62     |
+| train_loss_q0  | 2.98     |
+| train_loss_q1  | 1.95     |
+-----------------------------
+-----------------------------
+| grad_norm      | 1.32     |
+| param_norm     | 50.4     |
+| samples        | 1.28e+05 |
+| step           | 1e+03    |
+| train_acc@1    | 0.688    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.924    |
+| train_loss_q0  | 0.059    |
+| train_loss_q1  | 0.808    |
+-----------------------------
+-----------------------------
+| grad_norm      | 1.07     |
+| param_norm     | 51.1     |
+| samples        | 2.56e+05 |
+| step           | 2e+03    |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.713    |
+| train_loss_q0  | 0.0104   |
+| train_loss_q1  | 3.28     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.971    |
+| param_norm     | 51.8     |
+| samples        | 3.84e+05 |
+| step           | 3e+03    |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.792    |
+| train_loss_q0  | 2.62     |
+| train_loss_q1  | 0.2      |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.909    |
+| param_norm     | 52.4     |
+| samples        | 5.12e+05 |
+| step           | 4e+03    |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.536    |
+| train_loss_q0  | 0.00165  |
+| train_loss_q1  | 2.23     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.872    |
+| param_norm     | 53       |
+| samples        | 6.4e+05  |
+| step           | 5e+03    |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.64     |
+| train_loss_q0  | 0.000449 |
+| train_loss_q1  | 2.48     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.831    |
+| param_norm     | 53.6     |
+| samples        | 7.68e+05 |
+| step           | 6e+03    |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.592    |
+| train_loss_q0  | 8.14e-05 |
+| train_loss_q1  | 0.261    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.804    |
+| param_norm     | 54.3     |
+| samples        | 8.96e+05 |
+| step           | 7e+03    |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.601    |
+| train_loss_q0  | 0.0432   |
+| train_loss_q1  | 1.15     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.785    |
+| param_norm     | 55       |
+| samples        | 1.02e+06 |
+| step           | 8e+03    |
+| train_acc@1    | 0.742    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.682    |
+| train_loss_q0  | 0.00157  |
+| train_loss_q1  | 0.0214   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.763    |
+| param_norm     | 55.7     |
+| samples        | 1.15e+06 |
+| step           | 9e+03    |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.654    |
+| train_loss_q0  | 0.00574  |
+| train_loss_q1  | 1.65     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.744    |
+| param_norm     | 56.5     |
+| samples        | 1.28e+06 |
+| step           | 1e+04    |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.666    |
+| train_loss_q0  | 3.55     |
+| train_loss_q1  | 4.29     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.728    |
+| param_norm     | 57.2     |
+| samples        | 1.41e+06 |
+| step           | 1.1e+04  |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.639    |
+| train_loss_q0  | 2.15e-06 |
+| train_loss_q1  | 0.718    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.717    |
+| param_norm     | 58       |
+| samples        | 1.54e+06 |
+| step           | 1.2e+04  |
+| train_acc@1    | 0.695    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.797    |
+| train_loss_q0  | 0.000222 |
+| train_loss_q1  | 0.648    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.701    |
+| param_norm     | 58.8     |
+| samples        | 1.66e+06 |
+| step           | 1.3e+04  |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.504    |
+| train_loss_q0  | 0.000884 |
+| train_loss_q1  | 1.13     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.689    |
+| param_norm     | 59.5     |
+| samples        | 1.79e+06 |
+| step           | 1.4e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.595    |
+| train_loss_q0  | 0.00639  |
+| train_loss_q1  | 0.628    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.681    |
+| param_norm     | 60.3     |
+| samples        | 1.92e+06 |
+| step           | 1.5e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.648    |
+| train_loss_q0  | 0.000735 |
+| train_loss_q1  | 0.0298   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.675    |
+| param_norm     | 61       |
+| samples        | 2.05e+06 |
+| step           | 1.6e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.682    |
+| train_loss_q0  | 0.000198 |
+| train_loss_q1  | 0.0016   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.664    |
+| param_norm     | 61.7     |
+| samples        | 2.18e+06 |
+| step           | 1.7e+04  |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.637    |
+| train_loss_q0  | 0.00797  |
+| train_loss_q1  | 0.279    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.654    |
+| param_norm     | 62.6     |
+| samples        | 2.3e+06  |
+| step           | 1.8e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.498    |
+| train_loss_q0  | 0.000564 |
+| train_loss_q1  | 1.45     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.65     |
+| param_norm     | 63.3     |
+| samples        | 2.43e+06 |
+| step           | 1.9e+04  |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.6      |
+| train_loss_q0  | 0.00671  |
+| train_loss_q1  | 0.19     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.645    |
+| param_norm     | 64       |
+| samples        | 2.56e+06 |
+| step           | 2e+04    |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.661    |
+| train_loss_q0  | 5.01e-06 |
+| train_loss_q1  | 1.47     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.639    |
+| param_norm     | 64.7     |
+| samples        | 2.69e+06 |
+| step           | 2.1e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.626    |
+| train_loss_q0  | 0.033    |
+| train_loss_q1  | 0.000404 |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.632    |
+| param_norm     | 65.4     |
+| samples        | 2.82e+06 |
+| step           | 2.2e+04  |
+| train_acc@1    | 0.867    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.435    |
+| train_loss_q0  | 0.0207   |
+| train_loss_q1  | 0.184    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.63     |
+| param_norm     | 66.2     |
+| samples        | 2.94e+06 |
+| step           | 2.3e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.54     |
+| train_loss_q0  | 0.272    |
+| train_loss_q1  | 2.78     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.62     |
+| param_norm     | 66.9     |
+| samples        | 3.07e+06 |
+| step           | 2.4e+04  |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.628    |
+| train_loss_q0  | 0.106    |
+| train_loss_q1  | 0.369    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.616    |
+| param_norm     | 67.6     |
+| samples        | 3.2e+06  |
+| step           | 2.5e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.554    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 2.37     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.61     |
+| param_norm     | 68.2     |
+| samples        | 3.33e+06 |
+| step           | 2.6e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.527    |
+| train_loss_q0  | 4.34e-05 |
+| train_loss_q1  | 0.586    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.603    |
+| param_norm     | 69       |
+| samples        | 3.46e+06 |
+| step           | 2.7e+04  |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.586    |
+| train_loss_q0  | 0.00788  |
+| train_loss_q1  | 0.573    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.602    |
+| param_norm     | 69.7     |
+| samples        | 3.58e+06 |
+| step           | 2.8e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.525    |
+| train_loss_q0  | 0.00385  |
+| train_loss_q1  | 0.705    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.597    |
+| param_norm     | 70.3     |
+| samples        | 3.71e+06 |
+| step           | 2.9e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.669    |
+| train_loss_q0  | 5.96e-07 |
+| train_loss_q1  | 0.0581   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.593    |
+| param_norm     | 71       |
+| samples        | 3.84e+06 |
+| step           | 3e+04    |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.581    |
+| train_loss_q0  | 1.79e-06 |
+| train_loss_q1  | 1.44     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.59     |
+| param_norm     | 71.6     |
+| samples        | 3.97e+06 |
+| step           | 3.1e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.503    |
+| train_loss_q0  | 0.00172  |
+| train_loss_q1  | 4.15     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.584    |
+| param_norm     | 72.3     |
+| samples        | 4.1e+06  |
+| step           | 3.2e+04  |
+| train_acc@1    | 0.719    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.7      |
+| train_loss_q0  | 7.27e-05 |
+| train_loss_q1  | 2.23     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.583    |
+| param_norm     | 72.8     |
+| samples        | 4.22e+06 |
+| step           | 3.3e+04  |
+| train_acc@1    | 0.711    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.817    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.0644   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.58     |
+| param_norm     | 73.4     |
+| samples        | 4.35e+06 |
+| step           | 3.4e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.453    |
+| train_loss_q0  | 0.191    |
+| train_loss_q1  | 0.1      |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.576    |
+| param_norm     | 74.1     |
+| samples        | 4.48e+06 |
+| step           | 3.5e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.549    |
+| train_loss_q0  | 0.00171  |
+| train_loss_q1  | 1.09     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.574    |
+| param_norm     | 74.6     |
+| samples        | 4.61e+06 |
+| step           | 3.6e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.605    |
+| train_loss_q0  | 0.288    |
+| train_loss_q1  | 0.0542   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.571    |
+| param_norm     | 75.2     |
+| samples        | 4.74e+06 |
+| step           | 3.7e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.591    |
+| train_loss_q0  | 0.000428 |
+| train_loss_q1  | 0.24     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.569    |
+| param_norm     | 75.7     |
+| samples        | 4.86e+06 |
+| step           | 3.8e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.465    |
+| train_loss_q0  | 0.000861 |
+| train_loss_q1  | 0.0121   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.565    |
+| param_norm     | 76.3     |
+| samples        | 4.99e+06 |
+| step           | 3.9e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.595    |
+| train_loss_q0  | 0.00349  |
+| train_loss_q1  | 0.498    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.564    |
+| param_norm     | 76.8     |
+| samples        | 5.12e+06 |
+| step           | 4e+04    |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.471    |
+| train_loss_q0  | 4.05e-06 |
+| train_loss_q1  | 0.515    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.559    |
+| param_norm     | 77.3     |
+| samples        | 5.25e+06 |
+| step           | 4.1e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.726    |
+| train_loss_q0  | 2.03e-06 |
+| train_loss_q1  | 0.00777  |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.554    |
+| param_norm     | 77.9     |
+| samples        | 5.38e+06 |
+| step           | 4.2e+04  |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.674    |
+| train_loss_q0  | 0.00389  |
+| train_loss_q1  | 0.378    |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.552    |
+| param_norm     | 78.4     |
+| samples        | 5.5e+06  |
+| step           | 4.3e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.572    |
+| train_loss_q0  | 0.000365 |
+| train_loss_q1  | 0.142    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.551    |
+| param_norm     | 78.9     |
+| samples        | 5.63e+06 |
+| step           | 4.4e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.613    |
+| train_loss_q0  | 0.00757  |
+| train_loss_q1  | 6.08     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.551    |
+| param_norm     | 79.4     |
+| samples        | 5.76e+06 |
+| step           | 4.5e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.542    |
+| train_loss_q0  | 0.0514   |
+| train_loss_q1  | 4.23     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.548    |
+| param_norm     | 79.9     |
+| samples        | 5.89e+06 |
+| step           | 4.6e+04  |
+| train_acc@1    | 0.75     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.656    |
+| train_loss_q0  | 0.00209  |
+| train_loss_q1  | 0.0804   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.545    |
+| param_norm     | 80.3     |
+| samples        | 6.02e+06 |
+| step           | 4.7e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.535    |
+| train_loss_q0  | 2.4      |
+| train_loss_q1  | 1.87     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.545    |
+| param_norm     | 80.8     |
+| samples        | 6.14e+06 |
+| step           | 4.8e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.626    |
+| train_loss_q0  | 4.39e-05 |
+| train_loss_q1  | 0.513    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.541    |
+| param_norm     | 81.3     |
+| samples        | 6.27e+06 |
+| step           | 4.9e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.609    |
+| train_loss_q0  | 1.43e-06 |
+| train_loss_q1  | 0.0134   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.539    |
+| param_norm     | 81.8     |
+| samples        | 6.4e+06  |
+| step           | 5e+04    |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.575    |
+| train_loss_q0  | 4.49e-05 |
+| train_loss_q1  | 2.19     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.538    |
+| param_norm     | 82.2     |
+| samples        | 6.53e+06 |
+| step           | 5.1e+04  |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.638    |
+| train_loss_q0  | 1.79e-06 |
+| train_loss_q1  | 3.77     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.535    |
+| param_norm     | 82.7     |
+| samples        | 6.66e+06 |
+| step           | 5.2e+04  |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.479    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 2.56     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.535    |
+| param_norm     | 83.2     |
+| samples        | 6.78e+06 |
+| step           | 5.3e+04  |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.72     |
+| train_loss_q0  | 0.0516   |
+| train_loss_q1  | 1.01     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.534    |
+| param_norm     | 83.6     |
+| samples        | 6.91e+06 |
+| step           | 5.4e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.551    |
+| train_loss_q0  | 5.48e-06 |
+| train_loss_q1  | 1.32     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.531    |
+| param_norm     | 84.1     |
+| samples        | 7.04e+06 |
+| step           | 5.5e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.59     |
+| train_loss_q0  | 0.00879  |
+| train_loss_q1  | 0.108    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.527    |
+| param_norm     | 84.5     |
+| samples        | 7.17e+06 |
+| step           | 5.6e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.557    |
+| train_loss_q0  | 0.0173   |
+| train_loss_q1  | 0.149    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.524    |
+| param_norm     | 84.9     |
+| samples        | 7.3e+06  |
+| step           | 5.7e+04  |
+| train_acc@1    | 0.875    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.428    |
+| train_loss_q0  | 2.38e-07 |
+| train_loss_q1  | 0.747    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.521    |
+| param_norm     | 85.4     |
+| samples        | 7.42e+06 |
+| step           | 5.8e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.6      |
+| train_loss_q0  | 6.44e-06 |
+| train_loss_q1  | 0.796    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.523    |
+| param_norm     | 85.9     |
+| samples        | 7.55e+06 |
+| step           | 5.9e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.514    |
+| train_loss_q0  | 5.51e-05 |
+| train_loss_q1  | 0.0275   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.522    |
+| param_norm     | 86.3     |
+| samples        | 7.68e+06 |
+| step           | 6e+04    |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.68     |
+| train_loss_q0  | 0.0328   |
+| train_loss_q1  | 0.0603   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.52     |
+| param_norm     | 86.7     |
+| samples        | 7.81e+06 |
+| step           | 6.1e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.546    |
+| train_loss_q0  | 0.00583  |
+| train_loss_q1  | 0.214    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.518    |
+| param_norm     | 87.1     |
+| samples        | 7.94e+06 |
+| step           | 6.2e+04  |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.507    |
+| train_loss_q0  | 1.18e-05 |
+| train_loss_q1  | 3.73     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.516    |
+| param_norm     | 87.5     |
+| samples        | 8.06e+06 |
+| step           | 6.3e+04  |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.54     |
+| train_loss_q0  | 1.41e-05 |
+| train_loss_q1  | 0.3      |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.516    |
+| param_norm     | 87.9     |
+| samples        | 8.19e+06 |
+| step           | 6.4e+04  |
+| train_acc@1    | 0.867    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.484    |
+| train_loss_q0  | 2.38e-07 |
+| train_loss_q1  | 6.44e-06 |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.514    |
+| param_norm     | 88.4     |
+| samples        | 8.32e+06 |
+| step           | 6.5e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.541    |
+| train_loss_q0  | 1.03e-05 |
+| train_loss_q1  | 1.29     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.514    |
+| param_norm     | 88.8     |
+| samples        | 8.45e+06 |
+| step           | 6.6e+04  |
+| train_acc@1    | 0.727    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.782    |
+| train_loss_q0  | 1.31e-06 |
+| train_loss_q1  | 1.23     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.511    |
+| param_norm     | 89.2     |
+| samples        | 8.58e+06 |
+| step           | 6.7e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.579    |
+| train_loss_q0  | 0.0436   |
+| train_loss_q1  | 0.791    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.509    |
+| param_norm     | 89.6     |
+| samples        | 8.7e+06  |
+| step           | 6.8e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.573    |
+| train_loss_q0  | 1.17     |
+| train_loss_q1  | 0.775    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.506    |
+| param_norm     | 90       |
+| samples        | 8.83e+06 |
+| step           | 6.9e+04  |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.496    |
+| train_loss_q0  | 0.314    |
+| train_loss_q1  | 0.0039   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.505    |
+| param_norm     | 90.4     |
+| samples        | 8.96e+06 |
+| step           | 7e+04    |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.631    |
+| train_loss_q0  | 0.000101 |
+| train_loss_q1  | 0.256    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.506    |
+| param_norm     | 90.8     |
+| samples        | 9.09e+06 |
+| step           | 7.1e+04  |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.623    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 3.75     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.504    |
+| param_norm     | 91.3     |
+| samples        | 9.22e+06 |
+| step           | 7.2e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.617    |
+| train_loss_q0  | 2.15e-06 |
+| train_loss_q1  | 3.09     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.506    |
+| param_norm     | 91.6     |
+| samples        | 9.34e+06 |
+| step           | 7.3e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.623    |
+| train_loss_q0  | 0.00579  |
+| train_loss_q1  | 2.38e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.5      |
+| param_norm     | 92.1     |
+| samples        | 9.47e+06 |
+| step           | 7.4e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.597    |
+| train_loss_q0  | 1.79e-06 |
+| train_loss_q1  | 1.53     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.501    |
+| param_norm     | 92.5     |
+| samples        | 9.6e+06  |
+| step           | 7.5e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.616    |
+| train_loss_q0  | 0.00498  |
+| train_loss_q1  | 0.0055   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.499    |
+| param_norm     | 92.8     |
+| samples        | 9.73e+06 |
+| step           | 7.6e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.694    |
+| train_loss_q0  | 4.77e-07 |
+| train_loss_q1  | 1.34     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.497    |
+| param_norm     | 93.3     |
+| samples        | 9.86e+06 |
+| step           | 7.7e+04  |
+| train_acc@1    | 0.852    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.459    |
+| train_loss_q0  | 0.00299  |
+| train_loss_q1  | 0.0567   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.499    |
+| param_norm     | 93.6     |
+| samples        | 9.98e+06 |
+| step           | 7.8e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.612    |
+| train_loss_q0  | 0.00183  |
+| train_loss_q1  | 1.13     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.496    |
+| param_norm     | 94.1     |
+| samples        | 1.01e+07 |
+| step           | 7.9e+04  |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.5      |
+| train_loss_q0  | 0.00239  |
+| train_loss_q1  | 0.435    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.496    |
+| param_norm     | 94.4     |
+| samples        | 1.02e+07 |
+| step           | 8e+04    |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.605    |
+| train_loss_q0  | 0.000257 |
+| train_loss_q1  | 0.589    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.49     |
+| param_norm     | 94.7     |
+| samples        | 1.04e+07 |
+| step           | 8.1e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.693    |
+| train_loss_q0  | 0.000103 |
+| train_loss_q1  | 0.000114 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.49     |
+| param_norm     | 95.1     |
+| samples        | 1.05e+07 |
+| step           | 8.2e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.604    |
+| train_loss_q0  | 7.75e-06 |
+| train_loss_q1  | 0.0447   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.489    |
+| param_norm     | 95.5     |
+| samples        | 1.06e+07 |
+| step           | 8.3e+04  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.558    |
+| train_loss_q0  | 0.000953 |
+| train_loss_q1  | 1.57     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.491    |
+| param_norm     | 95.9     |
+| samples        | 1.08e+07 |
+| step           | 8.4e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.595    |
+| train_loss_q0  | 0.00909  |
+| train_loss_q1  | 8.72     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.49     |
+| param_norm     | 96.2     |
+| samples        | 1.09e+07 |
+| step           | 8.5e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.6      |
+| train_loss_q0  | 1.09     |
+| train_loss_q1  | 5.08     |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.487    |
+| param_norm     | 96.6     |
+| samples        | 1.1e+07  |
+| step           | 8.6e+04  |
+| train_acc@1    | 0.867    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.527    |
+| train_loss_q0  | 0.00335  |
+| train_loss_q1  | 1        |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.487    |
+| param_norm     | 97       |
+| samples        | 1.11e+07 |
+| step           | 8.7e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.611    |
+| train_loss_q0  | 0.00173  |
+| train_loss_q1  | 0.637    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.485    |
+| param_norm     | 97.4     |
+| samples        | 1.13e+07 |
+| step           | 8.8e+04  |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.541    |
+| train_loss_q0  | 0.000113 |
+| train_loss_q1  | 0.301    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.488    |
+| param_norm     | 97.7     |
+| samples        | 1.14e+07 |
+| step           | 8.9e+04  |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.639    |
+| train_loss_q0  | 0.0242   |
+| train_loss_q1  | 0.453    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.483    |
+| param_norm     | 98.1     |
+| samples        | 1.15e+07 |
+| step           | 9e+04    |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.587    |
+| train_loss_q0  | 2.37e-05 |
+| train_loss_q1  | 1.89     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.481    |
+| param_norm     | 98.5     |
+| samples        | 1.16e+07 |
+| step           | 9.1e+04  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.582    |
+| train_loss_q0  | 0.000433 |
+| train_loss_q1  | 0.678    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.479    |
+| param_norm     | 98.9     |
+| samples        | 1.18e+07 |
+| step           | 9.2e+04  |
+| train_acc@1    | 0.75     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.711    |
+| train_loss_q0  | 0.00452  |
+| train_loss_q1  | 0.115    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.48     |
+| param_norm     | 99.2     |
+| samples        | 1.19e+07 |
+| step           | 9.3e+04  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.656    |
+| train_loss_q0  | 0.00046  |
+| train_loss_q1  | 0.969    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.477    |
+| param_norm     | 99.6     |
+| samples        | 1.2e+07  |
+| step           | 9.4e+04  |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.591    |
+| train_loss_q0  | 0.00788  |
+| train_loss_q1  | 1.16     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.481    |
+| param_norm     | 100      |
+| samples        | 1.22e+07 |
+| step           | 9.5e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.506    |
+| train_loss_q0  | 0.00033  |
+| train_loss_q1  | 0.0939   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.478    |
+| param_norm     | 100      |
+| samples        | 1.23e+07 |
+| step           | 9.6e+04  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.603    |
+| train_loss_q0  | 1.62e-05 |
+| train_loss_q1  | 0.352    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.481    |
+| param_norm     | 101      |
+| samples        | 1.24e+07 |
+| step           | 9.7e+04  |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.788    |
+| train_loss_q0  | 6.32e-06 |
+| train_loss_q1  | 1.02     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.478    |
+| param_norm     | 101      |
+| samples        | 1.25e+07 |
+| step           | 9.8e+04  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.626    |
+| train_loss_q0  | 6.81e-05 |
+| train_loss_q1  | 1.19e-07 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.474    |
+| param_norm     | 101      |
+| samples        | 1.27e+07 |
+| step           | 9.9e+04  |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.581    |
+| train_loss_q0  | 0.0363   |
+| train_loss_q1  | 1.54     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.475    |
+| param_norm     | 102      |
+| samples        | 1.28e+07 |
+| step           | 1e+05    |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.557    |
+| train_loss_q0  | 0.00133  |
+| train_loss_q1  | 0.164    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.473    |
+| param_norm     | 102      |
+| samples        | 1.29e+07 |
+| step           | 1.01e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.549    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 0.189    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.473    |
+| param_norm     | 103      |
+| samples        | 1.31e+07 |
+| step           | 1.02e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.61     |
+| train_loss_q0  | 0.0011   |
+| train_loss_q1  | 1.04     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.477    |
+| param_norm     | 103      |
+| samples        | 1.32e+07 |
+| step           | 1.03e+05 |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.535    |
+| train_loss_q0  | 1.13e-05 |
+| train_loss_q1  | 0.163    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.473    |
+| param_norm     | 103      |
+| samples        | 1.33e+07 |
+| step           | 1.04e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.632    |
+| train_loss_q0  | 0.000405 |
+| train_loss_q1  | 1.61     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.472    |
+| param_norm     | 104      |
+| samples        | 1.34e+07 |
+| step           | 1.05e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.626    |
+| train_loss_q0  | 1.85     |
+| train_loss_q1  | 6.66e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.471    |
+| param_norm     | 104      |
+| samples        | 1.36e+07 |
+| step           | 1.06e+05 |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.448    |
+| train_loss_q0  | 0.0156   |
+| train_loss_q1  | 3.33     |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.469    |
+| param_norm     | 104      |
+| samples        | 1.37e+07 |
+| step           | 1.07e+05 |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.635    |
+| train_loss_q0  | 0.348    |
+| train_loss_q1  | 1.72     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.47     |
+| param_norm     | 105      |
+| samples        | 1.38e+07 |
+| step           | 1.08e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.56     |
+| train_loss_q0  | 0.00493  |
+| train_loss_q1  | 1.04     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.467    |
+| param_norm     | 105      |
+| samples        | 1.4e+07  |
+| step           | 1.09e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.679    |
+| train_loss_q0  | 5.96e-07 |
+| train_loss_q1  | 1.71     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.464    |
+| param_norm     | 105      |
+| samples        | 1.41e+07 |
+| step           | 1.1e+05  |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.59     |
+| train_loss_q0  | 0.00209  |
+| train_loss_q1  | 0.00173  |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.465    |
+| param_norm     | 106      |
+| samples        | 1.42e+07 |
+| step           | 1.11e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.486    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 2.16     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.464    |
+| param_norm     | 106      |
+| samples        | 1.43e+07 |
+| step           | 1.12e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.535    |
+| train_loss_q0  | 2.86e-06 |
+| train_loss_q1  | 2.14     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.465    |
+| param_norm     | 106      |
+| samples        | 1.45e+07 |
+| step           | 1.13e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.602    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 3.57     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.461    |
+| param_norm     | 107      |
+| samples        | 1.46e+07 |
+| step           | 1.14e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.667    |
+| train_loss_q0  | 3.93e-06 |
+| train_loss_q1  | 1.43     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.463    |
+| param_norm     | 107      |
+| samples        | 1.47e+07 |
+| step           | 1.15e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.646    |
+| train_loss_q0  | 0.0814   |
+| train_loss_q1  | 0.0421   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.462    |
+| param_norm     | 107      |
+| samples        | 1.48e+07 |
+| step           | 1.16e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.505    |
+| train_loss_q0  | 0.000199 |
+| train_loss_q1  | 0.72     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.463    |
+| param_norm     | 108      |
+| samples        | 1.5e+07  |
+| step           | 1.17e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.492    |
+| train_loss_q0  | 0.00053  |
+| train_loss_q1  | 0.0866   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.46     |
+| param_norm     | 108      |
+| samples        | 1.51e+07 |
+| step           | 1.18e+05 |
+| train_acc@1    | 0.75     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.778    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 2.29     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.46     |
+| param_norm     | 108      |
+| samples        | 1.52e+07 |
+| step           | 1.19e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.541    |
+| train_loss_q0  | 0.000207 |
+| train_loss_q1  | 0.245    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.457    |
+| param_norm     | 109      |
+| samples        | 1.54e+07 |
+| step           | 1.2e+05  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.65     |
+| train_loss_q0  | 1.55e-06 |
+| train_loss_q1  | 2.05     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.459    |
+| param_norm     | 109      |
+| samples        | 1.55e+07 |
+| step           | 1.21e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.61     |
+| train_loss_q0  | 0.0379   |
+| train_loss_q1  | 0.151    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.458    |
+| param_norm     | 109      |
+| samples        | 1.56e+07 |
+| step           | 1.22e+05 |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.465    |
+| train_loss_q0  | 0.0017   |
+| train_loss_q1  | 0.0554   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.458    |
+| param_norm     | 110      |
+| samples        | 1.57e+07 |
+| step           | 1.23e+05 |
+| train_acc@1    | 0.867    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.402    |
+| train_loss_q0  | 0.00516  |
+| train_loss_q1  | 0.902    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.457    |
+| param_norm     | 110      |
+| samples        | 1.59e+07 |
+| step           | 1.24e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.591    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 0.117    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.458    |
+| param_norm     | 110      |
+| samples        | 1.6e+07  |
+| step           | 1.25e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.627    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.0828   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.452    |
+| param_norm     | 110      |
+| samples        | 1.61e+07 |
+| step           | 1.26e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.636    |
+| train_loss_q0  | 0.000264 |
+| train_loss_q1  | 1.07     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.451    |
+| param_norm     | 111      |
+| samples        | 1.63e+07 |
+| step           | 1.27e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.611    |
+| train_loss_q0  | 0.00272  |
+| train_loss_q1  | 1.62     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.453    |
+| param_norm     | 111      |
+| samples        | 1.64e+07 |
+| step           | 1.28e+05 |
+| train_acc@1    | 0.734    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.732    |
+| train_loss_q0  | 2.66e-05 |
+| train_loss_q1  | 0.0834   |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.452    |
+| param_norm     | 112      |
+| samples        | 1.65e+07 |
+| step           | 1.29e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.667    |
+| train_loss_q0  | 0.00228  |
+| train_loss_q1  | 0.211    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.453    |
+| param_norm     | 112      |
+| samples        | 1.66e+07 |
+| step           | 1.3e+05  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.509    |
+| train_loss_q0  | 8.46e-05 |
+| train_loss_q1  | 0.031    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.451    |
+| param_norm     | 112      |
+| samples        | 1.68e+07 |
+| step           | 1.31e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.557    |
+| train_loss_q0  | 0.116    |
+| train_loss_q1  | 1.34     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.45     |
+| param_norm     | 112      |
+| samples        | 1.69e+07 |
+| step           | 1.32e+05 |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.403    |
+| train_loss_q0  | 0.0544   |
+| train_loss_q1  | 1.01     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.451    |
+| param_norm     | 113      |
+| samples        | 1.7e+07  |
+| step           | 1.33e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.482    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.0803   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.452    |
+| param_norm     | 113      |
+| samples        | 1.72e+07 |
+| step           | 1.34e+05 |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.503    |
+| train_loss_q0  | 0.129    |
+| train_loss_q1  | 1.73e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.448    |
+| param_norm     | 113      |
+| samples        | 1.73e+07 |
+| step           | 1.35e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.555    |
+| train_loss_q0  | 0.000937 |
+| train_loss_q1  | 1.31     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.448    |
+| param_norm     | 114      |
+| samples        | 1.74e+07 |
+| step           | 1.36e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.518    |
+| train_loss_q0  | 0.00236  |
+| train_loss_q1  | 1.19     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.448    |
+| param_norm     | 114      |
+| samples        | 1.75e+07 |
+| step           | 1.37e+05 |
+| train_acc@1    | 0.906    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.404    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 1.11     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.447    |
+| param_norm     | 114      |
+| samples        | 1.77e+07 |
+| step           | 1.38e+05 |
+| train_acc@1    | 0.742    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.778    |
+| train_loss_q0  | 0.000271 |
+| train_loss_q1  | 0.296    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.445    |
+| param_norm     | 115      |
+| samples        | 1.78e+07 |
+| step           | 1.39e+05 |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.434    |
+| train_loss_q0  | 0.183    |
+| train_loss_q1  | 2.35     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.445    |
+| param_norm     | 115      |
+| samples        | 1.79e+07 |
+| step           | 1.4e+05  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.627    |
+| train_loss_q0  | 0.0731   |
+| train_loss_q1  | 1.38     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.445    |
+| param_norm     | 115      |
+| samples        | 1.8e+07  |
+| step           | 1.41e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.65     |
+| train_loss_q0  | 2.38e-07 |
+| train_loss_q1  | 2.04     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.449    |
+| param_norm     | 116      |
+| samples        | 1.82e+07 |
+| step           | 1.42e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.531    |
+| train_loss_q0  | 7.81e-05 |
+| train_loss_q1  | 1.75     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.447    |
+| param_norm     | 116      |
+| samples        | 1.83e+07 |
+| step           | 1.43e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.572    |
+| train_loss_q0  | 0.0476   |
+| train_loss_q1  | 0.0686   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.447    |
+| param_norm     | 116      |
+| samples        | 1.84e+07 |
+| step           | 1.44e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.555    |
+| train_loss_q0  | 0.188    |
+| train_loss_q1  | 0.854    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.443    |
+| param_norm     | 116      |
+| samples        | 1.86e+07 |
+| step           | 1.45e+05 |
+| train_acc@1    | 0.883    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.462    |
+| train_loss_q0  | 0.48     |
+| train_loss_q1  | 0.019    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.443    |
+| param_norm     | 117      |
+| samples        | 1.87e+07 |
+| step           | 1.46e+05 |
+| train_acc@1    | 0.75     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.651    |
+| train_loss_q0  | 0.00102  |
+| train_loss_q1  | 0.0167   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.443    |
+| param_norm     | 117      |
+| samples        | 1.88e+07 |
+| step           | 1.47e+05 |
+| train_acc@1    | 0.859    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.514    |
+| train_loss_q0  | 0.00447  |
+| train_loss_q1  | 0.0442   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.442    |
+| param_norm     | 117      |
+| samples        | 1.89e+07 |
+| step           | 1.48e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.612    |
+| train_loss_q0  | 0.365    |
+| train_loss_q1  | 0.342    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.441    |
+| param_norm     | 118      |
+| samples        | 1.91e+07 |
+| step           | 1.49e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.617    |
+| train_loss_q0  | 0.000452 |
+| train_loss_q1  | 0.306    |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.441    |
+| param_norm     | 118      |
+| samples        | 1.92e+07 |
+| step           | 1.5e+05  |
+| train_acc@1    | 0.742    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.749    |
+| train_loss_q0  | 1.07e-06 |
+| train_loss_q1  | 2.5      |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.437    |
+| param_norm     | 118      |
+| samples        | 1.93e+07 |
+| step           | 1.51e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.59     |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 0.163    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.442    |
+| param_norm     | 119      |
+| samples        | 1.95e+07 |
+| step           | 1.52e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.622    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.274    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.437    |
+| param_norm     | 119      |
+| samples        | 1.96e+07 |
+| step           | 1.53e+05 |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.488    |
+| train_loss_q0  | 4.4e-05  |
+| train_loss_q1  | 1.05     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.44     |
+| param_norm     | 119      |
+| samples        | 1.97e+07 |
+| step           | 1.54e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.532    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.651    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.44     |
+| param_norm     | 119      |
+| samples        | 1.98e+07 |
+| step           | 1.55e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.647    |
+| train_loss_q0  | 0.463    |
+| train_loss_q1  | 2.15     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.441    |
+| param_norm     | 120      |
+| samples        | 2e+07    |
+| step           | 1.56e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.602    |
+| train_loss_q0  | 1.92e-05 |
+| train_loss_q1  | 0.00211  |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.441    |
+| param_norm     | 120      |
+| samples        | 2.01e+07 |
+| step           | 1.57e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.602    |
+| train_loss_q0  | 0.000461 |
+| train_loss_q1  | 3.07     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.438    |
+| param_norm     | 120      |
+| samples        | 2.02e+07 |
+| step           | 1.58e+05 |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.552    |
+| train_loss_q0  | 7.15e-07 |
+| train_loss_q1  | 0.328    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.442    |
+| param_norm     | 120      |
+| samples        | 2.04e+07 |
+| step           | 1.59e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.507    |
+| train_loss_q0  | 0.0209   |
+| train_loss_q1  | 0.404    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.434    |
+| param_norm     | 121      |
+| samples        | 2.05e+07 |
+| step           | 1.6e+05  |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.547    |
+| train_loss_q0  | 0.000317 |
+| train_loss_q1  | 0.138    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.436    |
+| param_norm     | 121      |
+| samples        | 2.06e+07 |
+| step           | 1.61e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.567    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.841    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.436    |
+| param_norm     | 121      |
+| samples        | 2.07e+07 |
+| step           | 1.62e+05 |
+| train_acc@1    | 0.719    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.79     |
+| train_loss_q0  | 0.00199  |
+| train_loss_q1  | 3.09     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.436    |
+| param_norm     | 122      |
+| samples        | 2.09e+07 |
+| step           | 1.63e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.54     |
+| train_loss_q0  | 0.000104 |
+| train_loss_q1  | 0.422    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.432    |
+| param_norm     | 122      |
+| samples        | 2.1e+07  |
+| step           | 1.64e+05 |
+| train_acc@1    | 0.727    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.709    |
+| train_loss_q0  | 1.59e-05 |
+| train_loss_q1  | 0.0552   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.435    |
+| param_norm     | 122      |
+| samples        | 2.11e+07 |
+| step           | 1.65e+05 |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.568    |
+| train_loss_q0  | 0.000133 |
+| train_loss_q1  | 3.69     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.437    |
+| param_norm     | 123      |
+| samples        | 2.12e+07 |
+| step           | 1.66e+05 |
+| train_acc@1    | 0.891    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.378    |
+| train_loss_q0  | 3.81e-05 |
+| train_loss_q1  | 0.00108  |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.434    |
+| param_norm     | 123      |
+| samples        | 2.14e+07 |
+| step           | 1.67e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.538    |
+| train_loss_q0  | 0.166    |
+| train_loss_q1  | 1.48     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.43     |
+| param_norm     | 123      |
+| samples        | 2.15e+07 |
+| step           | 1.68e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.649    |
+| train_loss_q0  | 0.00391  |
+| train_loss_q1  | 1.86     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.433    |
+| param_norm     | 124      |
+| samples        | 2.16e+07 |
+| step           | 1.69e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.559    |
+| train_loss_q0  | 2.26e-05 |
+| train_loss_q1  | 1.04     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.433    |
+| param_norm     | 124      |
+| samples        | 2.18e+07 |
+| step           | 1.7e+05  |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.589    |
+| train_loss_q0  | 0.00708  |
+| train_loss_q1  | 0.291    |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.431    |
+| param_norm     | 124      |
+| samples        | 2.19e+07 |
+| step           | 1.71e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.621    |
+| train_loss_q0  | 0.00177  |
+| train_loss_q1  | 0.986    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.431    |
+| param_norm     | 124      |
+| samples        | 2.2e+07  |
+| step           | 1.72e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.555    |
+| train_loss_q0  | 0.0108   |
+| train_loss_q1  | 0.000203 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.433    |
+| param_norm     | 125      |
+| samples        | 2.21e+07 |
+| step           | 1.73e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.428    |
+| train_loss_q0  | 2.26e-06 |
+| train_loss_q1  | 0.154    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.43     |
+| param_norm     | 125      |
+| samples        | 2.23e+07 |
+| step           | 1.74e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.622    |
+| train_loss_q0  | 1.91e-06 |
+| train_loss_q1  | 5.7      |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.434    |
+| param_norm     | 125      |
+| samples        | 2.24e+07 |
+| step           | 1.75e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.59     |
+| train_loss_q0  | 0.0167   |
+| train_loss_q1  | 0.742    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.43     |
+| param_norm     | 125      |
+| samples        | 2.25e+07 |
+| step           | 1.76e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.592    |
+| train_loss_q0  | 0.000768 |
+| train_loss_q1  | 2.23     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.433    |
+| param_norm     | 126      |
+| samples        | 2.27e+07 |
+| step           | 1.77e+05 |
+| train_acc@1    | 0.742    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.672    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 2.27     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.429    |
+| param_norm     | 126      |
+| samples        | 2.28e+07 |
+| step           | 1.78e+05 |
+| train_acc@1    | 0.734    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.723    |
+| train_loss_q0  | 7.15e-07 |
+| train_loss_q1  | 2.29     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.427    |
+| param_norm     | 126      |
+| samples        | 2.29e+07 |
+| step           | 1.79e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.588    |
+| train_loss_q0  | 0.0823   |
+| train_loss_q1  | 0.727    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.429    |
+| param_norm     | 127      |
+| samples        | 2.3e+07  |
+| step           | 1.8e+05  |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.574    |
+| train_loss_q0  | 4.43e-05 |
+| train_loss_q1  | 3.85     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.424    |
+| param_norm     | 127      |
+| samples        | 2.32e+07 |
+| step           | 1.81e+05 |
+| train_acc@1    | 0.797    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.627    |
+| train_loss_q0  | 0.141    |
+| train_loss_q1  | 1.13     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 127      |
+| samples        | 2.33e+07 |
+| step           | 1.82e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.507    |
+| train_loss_q0  | 0.155    |
+| train_loss_q1  | 0.0346   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.427    |
+| param_norm     | 127      |
+| samples        | 2.34e+07 |
+| step           | 1.83e+05 |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.452    |
+| train_loss_q0  | 3.48e-05 |
+| train_loss_q1  | 0.156    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.429    |
+| param_norm     | 127      |
+| samples        | 2.36e+07 |
+| step           | 1.84e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.588    |
+| train_loss_q0  | 2.38e-07 |
+| train_loss_q1  | 0.263    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.425    |
+| param_norm     | 128      |
+| samples        | 2.37e+07 |
+| step           | 1.85e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.632    |
+| train_loss_q0  | 0.00118  |
+| train_loss_q1  | -0       |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 128      |
+| samples        | 2.38e+07 |
+| step           | 1.86e+05 |
+| train_acc@1    | 0.852    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.473    |
+| train_loss_q0  | 0.00479  |
+| train_loss_q1  | 2.21     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 128      |
+| samples        | 2.39e+07 |
+| step           | 1.87e+05 |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.513    |
+| train_loss_q0  | 2.38e-07 |
+| train_loss_q1  | 0.0175   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.425    |
+| param_norm     | 129      |
+| samples        | 2.41e+07 |
+| step           | 1.88e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.625    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.956    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.425    |
+| param_norm     | 129      |
+| samples        | 2.42e+07 |
+| step           | 1.89e+05 |
+| train_acc@1    | 0.734    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.699    |
+| train_loss_q0  | 1.45     |
+| train_loss_q1  | 0.0443   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.423    |
+| param_norm     | 129      |
+| samples        | 2.43e+07 |
+| step           | 1.9e+05  |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.522    |
+| train_loss_q0  | 0.0464   |
+| train_loss_q1  | 0.219    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.424    |
+| param_norm     | 129      |
+| samples        | 2.44e+07 |
+| step           | 1.91e+05 |
+| train_acc@1    | 0.68     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.794    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.231    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.425    |
+| param_norm     | 130      |
+| samples        | 2.46e+07 |
+| step           | 1.92e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.556    |
+| train_loss_q0  | 0.00339  |
+| train_loss_q1  | 0.866    |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 130      |
+| samples        | 2.47e+07 |
+| step           | 1.93e+05 |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.626    |
+| train_loss_q0  | 0.000156 |
+| train_loss_q1  | 0.758    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.421    |
+| param_norm     | 130      |
+| samples        | 2.48e+07 |
+| step           | 1.94e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.472    |
+| train_loss_q0  | 0.000881 |
+| train_loss_q1  | 0.117    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.424    |
+| param_norm     | 131      |
+| samples        | 2.5e+07  |
+| step           | 1.95e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.574    |
+| train_loss_q0  | 0.132    |
+| train_loss_q1  | 0.47     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 131      |
+| samples        | 2.51e+07 |
+| step           | 1.96e+05 |
+| train_acc@1    | 0.719    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.738    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 1.89     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.424    |
+| param_norm     | 131      |
+| samples        | 2.52e+07 |
+| step           | 1.97e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.725    |
+| train_loss_q0  | 0.00064  |
+| train_loss_q1  | 1.97     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.422    |
+| param_norm     | 131      |
+| samples        | 2.53e+07 |
+| step           | 1.98e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.651    |
+| train_loss_q0  | 0.000476 |
+| train_loss_q1  | 0.867    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.42     |
+| param_norm     | 132      |
+| samples        | 2.55e+07 |
+| step           | 1.99e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.586    |
+| train_loss_q0  | 0.000531 |
+| train_loss_q1  | 0.439    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.426    |
+| param_norm     | 132      |
+| samples        | 2.56e+07 |
+| step           | 2e+05    |
+| train_acc@1    | 0.727    |
+| train_acc@1_q0 | 0        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.787    |
+| train_loss_q0  | 6.77     |
+| train_loss_q1  | 0.00118  |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.422    |
+| param_norm     | 132      |
+| samples        | 2.57e+07 |
+| step           | 2.01e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.5      |
+| train_loss_q0  | 0.0586   |
+| train_loss_q1  | 0.613    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.421    |
+| param_norm     | 133      |
+| samples        | 2.59e+07 |
+| step           | 2.02e+05 |
+| train_acc@1    | 0.742    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.634    |
+| train_loss_q0  | 1.7e-05  |
+| train_loss_q1  | 0.925    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.419    |
+| param_norm     | 133      |
+| samples        | 2.6e+07  |
+| step           | 2.03e+05 |
+| train_acc@1    | 0.758    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.698    |
+| train_loss_q0  | 0.00315  |
+| train_loss_q1  | 0.127    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 133      |
+| samples        | 2.61e+07 |
+| step           | 2.04e+05 |
+| train_acc@1    | 0.812    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.559    |
+| train_loss_q0  | 0.000737 |
+| train_loss_q1  | 4.37     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.418    |
+| param_norm     | 133      |
+| samples        | 2.62e+07 |
+| step           | 2.05e+05 |
+| train_acc@1    | 0.734    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.612    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 1.45     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.419    |
+| param_norm     | 134      |
+| samples        | 2.64e+07 |
+| step           | 2.06e+05 |
+| train_acc@1    | 0.766    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.699    |
+| train_loss_q0  | 0.898    |
+| train_loss_q1  | 0.138    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 134      |
+| samples        | 2.65e+07 |
+| step           | 2.07e+05 |
+| train_acc@1    | 0.781    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.618    |
+| train_loss_q0  | 0.000538 |
+| train_loss_q1  | 9.86e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 134      |
+| samples        | 2.66e+07 |
+| step           | 2.08e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.647    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.364    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.418    |
+| param_norm     | 134      |
+| samples        | 2.68e+07 |
+| step           | 2.09e+05 |
+| train_acc@1    | 0.844    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.46     |
+| train_loss_q0  | 0.00429  |
+| train_loss_q1  | 3.43e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 135      |
+| samples        | 2.69e+07 |
+| step           | 2.1e+05  |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.719    |
+| train_loss_q0  | 0.000288 |
+| train_loss_q1  | 0.52     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.414    |
+| param_norm     | 135      |
+| samples        | 2.7e+07  |
+| step           | 2.11e+05 |
+| train_acc@1    | 0.727    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.671    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 0.934    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.416    |
+| param_norm     | 135      |
+| samples        | 2.71e+07 |
+| step           | 2.12e+05 |
+| train_acc@1    | 0.828    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.537    |
+| train_loss_q0  | 7.15e-07 |
+| train_loss_q1  | 0.225    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 135      |
+| samples        | 2.73e+07 |
+| step           | 2.13e+05 |
+| train_acc@1    | 0.805    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.56     |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 1.48     |
+-----------------------------
+saving model...
+-----------------------------
+| grad_norm      | 0.415    |
+| param_norm     | 136      |
+| samples        | 2.74e+07 |
+| step           | 2.14e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.646    |
+| train_loss_q0  | 0.266    |
+| train_loss_q1  | 0.0118   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.417    |
+| param_norm     | 136      |
+| samples        | 2.75e+07 |
+| step           | 2.15e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.672    |
+| train_loss_q0  | 0.000379 |
+| train_loss_q1  | 0.0138   |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.412    |
+| param_norm     | 136      |
+| samples        | 2.76e+07 |
+| step           | 2.16e+05 |
+| train_acc@1    | 0.836    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.522    |
+| train_loss_q0  | 1.19e-07 |
+| train_loss_q1  | 2.07     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.415    |
+| param_norm     | 137      |
+| samples        | 2.78e+07 |
+| step           | 2.17e+05 |
+| train_acc@1    | 0.82     |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.476    |
+| train_loss_q0  | 0.00281  |
+| train_loss_q1  | 0.179    |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.416    |
+| param_norm     | 137      |
+| samples        | 2.79e+07 |
+| step           | 2.18e+05 |
+| train_acc@1    | 0.773    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.531    |
+| train_loss_q0  | 0.00196  |
+| train_loss_q1  | 2.41     |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.414    |
+| param_norm     | 137      |
+| samples        | 2.8e+07  |
+| step           | 2.19e+05 |
+| train_acc@1    | 0.852    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 1        |
+| train_loss     | 0.457    |
+| train_loss_q0  | 5.72e-05 |
+| train_loss_q1  | 6.09e-05 |
+-----------------------------
+-----------------------------
+| grad_norm      | 0.415    |
+| param_norm     | 137      |
+| samples        | 2.82e+07 |
+| step           | 2.2e+05  |
+| train_acc@1    | 0.789    |
+| train_acc@1_q0 | 1        |
+| train_acc@1_q1 | 0        |
+| train_loss     | 0.594    |
+| train_loss_q0  | -0       |
+| train_loss_q1  | 1.36     |
+-----------------------------
+saving model...
